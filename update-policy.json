@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.checkcheck.app",
-  "minimumVersionCode": 16,
+  "minimumVersionCode": 17,
   "requireLatest": true
 }
